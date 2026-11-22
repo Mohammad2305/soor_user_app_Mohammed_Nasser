@@ -13,4 +13,5 @@ class AppRoutes{
   static const String layout = "Layout";
   static const String conversation = "Conversation" ;
   static const String terms = "Terms" ;
+  static const String locationDeterminator = "Location Determinator";
 }

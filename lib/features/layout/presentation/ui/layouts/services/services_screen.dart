@@ -4,6 +4,7 @@ import 'package:soor_user_app/features/layout/presentation/ui/layouts/services/w
 import 'package:soor_user_app/features/layout/presentation/ui/widgets/custom_app_bar.dart';
 import '../../../../../../core/const/assets.dart';
 import '../../../../../../core/const/colors.dart';
+import '../../../../../../core/routes/routes.dart';
 
 class ServicesScreen extends StatelessWidget {
   const ServicesScreen({super.key});
@@ -19,13 +20,17 @@ class ServicesScreen extends StatelessWidget {
           svgImage: AppAssets.single,
           gradientColors: [AppColors.sweetHoney, AppColors.superBrown],
           label: "Individual",
-          onTap: () {},
+          onTap: (){
+            Navigator.pushNamed(context, AppRoutes.locationDeterminator);
+          },
         ),
         OrdersType(
           svgImage: AppAssets.group,
           gradientColors: [AppColors.primary, AppColors.hiddenSapphire],
           label: "Occasions",
-          onTap: () {},
+          onTap: (){
+            Navigator.pushNamed(context, AppRoutes.locationDeterminator);
+          },
         ),
       ],
     );

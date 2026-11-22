@@ -10,26 +10,30 @@ class GradientCircle extends StatelessWidget {
   final String? label;
   final double diameter;
   final double? iconSize;
-  const GradientCircle({super.key, required this.svgImage, required this.gradientColors, this.label, required this.diameter, this.iconSize});
+  final void Function()? onTap;
+  const GradientCircle({super.key, required this.svgImage, required this.gradientColors, this.label, required this.diameter, this.iconSize, this.onTap});
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      decoration: AppBoxDecoration.general(gradientColors[0], 52.r)
-          .copyWith(
-        gradient: LinearGradient(
-          transform: GradientRotation(90),
-          colors: gradientColors,
+    return InkWell(
+      onTap: onTap,
+      child: Container(
+        decoration: AppBoxDecoration.general(gradientColors[0], 52.r)
+            .copyWith(
+          gradient: LinearGradient(
+            transform: GradientRotation(90),
+            colors: gradientColors,
+          ),
         ),
-      ),
-      width: diameter.w,
-      height: diameter.h,
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          SvgPicture.asset(svgImage, width: iconSize??20.w,),
-          label==null ? SizedBox.shrink() : Text(label!, style: AppTextStyles.textFtS16FW400),
-        ],
+        width: diameter.w,
+        height: diameter.h,
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            SvgPicture.asset(svgImage, width: iconSize??20.w,),
+            label==null ? SizedBox.shrink() : Text(label!, style: AppTextStyles.textFtS16FW400),
+          ],
+        ),
       ),
     );
   }

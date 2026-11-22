@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:soor_user_app/features/layout/presentation/manager/layout_cubit.dart';
+import 'package:soor_user_app/features/location_determinator/presentation/ui/location_determinator_screen.dart';
 import 'package:soor_user_app/features/profile/presentation/ui/profile_screen.dart';
 import 'package:soor_user_app/features/terms/presentation/ui/terms_screen.dart';
 import '../../features/auth/presentation/ui/pages/change_password_screen/change_password.dart';
@@ -51,6 +52,8 @@ class RouteNavigator {
         return MaterialPageRoute(builder: (context) => TermsScreen());
       case AppRoutes.profile:
         return MaterialPageRoute(builder: (context) => ProfileScreen());
+      case AppRoutes.locationDeterminator:
+        return MaterialPageRoute(builder: (context) => LocationDeterminatorScreen());
       default:
         return MaterialPageRoute(
           builder: (context) => Scaffold(

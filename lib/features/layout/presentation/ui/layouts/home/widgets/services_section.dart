@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:soor_user_app/core/const/assets.dart';
+import 'package:soor_user_app/core/routes/routes.dart';
 import 'package:soor_user_app/core/themes/app_text_styles.dart';
 import 'package:soor_user_app/features/layout/presentation/manager/layout_cubit.dart';
 import 'package:soor_user_app/features/layout/presentation/ui/layouts/home/widgets/gradient_circle.dart';
@@ -39,12 +40,18 @@ class ServicesSection extends StatelessWidget {
           spacing: 16.w,
           children: [
             GradientCircle(
+              onTap: () {
+                Navigator.pushNamed(context, AppRoutes.locationDeterminator);
+              },
               svgImage: AppAssets.single,
               gradientColors: [AppColors.sweetHoney, AppColors.superBrown],
               label: "Individual",
               diameter: 104,
             ),
             GradientCircle(
+              onTap: () {
+                Navigator.pushNamed(context, AppRoutes.locationDeterminator);
+              },
               svgImage: AppAssets.group,
               gradientColors: [AppColors.primary, AppColors.hiddenSapphire],
               label: "Occasions",
