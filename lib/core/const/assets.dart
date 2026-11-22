@@ -5,4 +5,10 @@ class AppAssets {
   static final String successful = "$images/successful.svg" ;
   static final String single = "$images/single.svg";
   static final String group = "$images/group.svg";
+  static final String global = "$images/global.svg";
+  static final String sms = "$images/sms.svg";
+  static final String terms = "$images/terms.svg";
+  static final String logout = "$images/logout.svg";
+  static final String iconLogo = "$images/icon_logo.svg";
+  static final String doubleCheck = "$images/double_check.svg";
 }

@@ -1,12 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:soor_user_app/features/layout/presentation/manager/layout_cubit.dart';
+import 'package:soor_user_app/features/profile/presentation/ui/profile_screen.dart';
+import 'package:soor_user_app/features/terms/presentation/ui/terms_screen.dart';
 import '../../features/auth/presentation/ui/pages/change_password_screen/change_password.dart';
 import '../../features/auth/presentation/ui/pages/forget_password_screen/forget_password.dart';
 import '../../features/auth/presentation/ui/pages/phone_verification_screen/phone_verification_screen.dart';
 import '../../features/auth/presentation/ui/pages/register_screen/register_screen.dart';
 import '../../features/auth/presentation/ui/pages/sign_in-screen/sign_in.dart';
 import '../../features/auth/presentation/ui/pages/successful_screen/success.dart';
+import '../../features/conversation/presentation/ui/conversation_screen.dart';
 import '../../features/layout/presentation/ui/pages/layout.dart';
 import '../../features/splash/presentation/screens/splash_screen.dart';
 import 'routes.dart';
@@ -42,6 +45,12 @@ class RouteNavigator {
           builder: (context) =>
               BlocProvider(create: (context) => LayoutCubit(), child: Layout()),
         );
+      case AppRoutes.conversation:
+        return MaterialPageRoute(builder: (context) => ConversationScreen());
+      case AppRoutes.terms:
+        return MaterialPageRoute(builder: (context) => TermsScreen());
+      case AppRoutes.profile:
+        return MaterialPageRoute(builder: (context) => ProfileScreen());
       default:
         return MaterialPageRoute(
           builder: (context) => Scaffold(

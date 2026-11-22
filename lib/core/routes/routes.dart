@@ -11,4 +11,6 @@ class AppRoutes{
   static const String success = "Success" ;
   // layout feature
   static const String layout = "Layout";
+  static const String conversation = "Conversation" ;
+  static const String terms = "Terms" ;
 }

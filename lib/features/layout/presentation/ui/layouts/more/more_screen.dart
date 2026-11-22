@@ -1,14 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:soor_user_app/core/const/assets.dart';
-import 'package:soor_user_app/core/extensions/strings.dart';
+import 'package:soor_user_app/core/const/colors.dart';
+import 'package:soor_user_app/core/routes/routes.dart';
 import 'package:soor_user_app/core/themes/app_text_styles.dart';
-import 'package:soor_user_app/features/layout/presentation/ui/layouts/services/widgets/orders_type.dart';
+import 'package:soor_user_app/features/layout/presentation/ui/layouts/more/widgets/profile_info.dart';
+import 'package:soor_user_app/features/layout/presentation/ui/layouts/more/widgets/setting_item.dart';
 import 'package:soor_user_app/features/layout/presentation/ui/widgets/custom_app_bar.dart';
-import '../../../../../../core/const/colors.dart';
-import '../../../../../../core/extensions/paddings.dart';
-import '../../../../../../core/themes/app_boxes_decoration.dart';
-import '../home/widgets/gradient_circle.dart';
 
 class MoreScreen extends StatelessWidget {
   const MoreScreen({super.key});
@@ -20,37 +18,44 @@ class MoreScreen extends StatelessWidget {
       spacing: 16.h,
       children: [
         CustomAppBar(appBarLabel: "more"),
-        Container(
-          decoration: AppBoxDecoration.general(AppColors.hiddenSapphire, 12.r),
-          padding: EdgeInsets.symmetric(vertical: 16.h, horizontal: 18.w),
+        ProfileInfo(),
+        SettingItem(
+          icon: AppAssets.global,
+          label: 'language change',
           child: Row(
             spacing: 8.w,
             children: [
-              GradientCircle(
-                svgImage: AppAssets.single,
-                gradientColors: [?Colors.blueGrey[700], ?Colors.blueGrey[700]],
-                diameter: 40,
+              Text(
+                "English",
+                style: AppTextStyles.textFtS14FW500.copyWith(
+                  color: AppColors.mainColor,
+                ),
               ),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    "user name".capitalizeEveryWord,
-                    style: AppTextStyles.textFtS14FW500,
-                  ),
-                  Text(
-                    "+9054545656",
-                    style: AppTextStyles.textFtS14FW500.copyWith(
-                      color: AppColors.greyDark,
-                    ),
-                  ),
-                ],
-              ),
-              Spacer(),
-              IconButton(onPressed: () {}, icon: Icon(Icons.edit)),
+              Icon(Icons.arrow_forward_ios, color: AppColors.mainColor),
             ],
           ),
-        ).symmetricPadding(horizontal: 15.w),
+        ),
+        SettingItem(
+          icon: AppAssets.sms,
+          label: 'conversations',
+          onTap: () {
+            Navigator.pushNamed(context, AppRoutes.conversation);
+          },
+        ),
+        SettingItem(
+          icon: AppAssets.terms,
+          label: 'terms and conditions',
+          onTap: () {
+            Navigator.pushNamed(context, AppRoutes.terms);
+          },
+        ),
+        SettingItem(
+          icon: AppAssets.logout,
+          label: 'logout',
+          onTap: () {
+            Navigator.pushNamed(context, AppRoutes.signIn);
+          },
+        ),
       ],
     );
   }

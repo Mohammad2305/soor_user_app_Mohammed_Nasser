@@ -9,12 +9,14 @@ class PasswordInput extends StatefulWidget {
   final String? inputTitle;
   final TextEditingController inputController;
   final String? Function(String?)? validator;
+  final Widget? suffixIcon;
 
   const PasswordInput({
     super.key,
     this.inputTitle,
     required this.inputController,
     this.validator,
+    this.suffixIcon,
   });
 
   @override
@@ -41,21 +43,26 @@ class _PasswordInputState extends State<PasswordInput> {
           obscureText: isSecure,
           validator: FormBuilderValidators.compose([
             ?widget.validator,
-            FormBuilderValidators.minLength(8)
+            FormBuilderValidators.minLength(8),
           ]),
           style: AppTextStyles.textFtS14FW500,
           cursorColor: Theme.of(context).colorScheme.onPrimary,
           decoration: InputDecoration(
-            hintText: "* "*8,
+            hintText: "* " * 8,
             suffixIcon: InkWell(
               onTap: () {
                 setState(() {
                   isSecure = !isSecure;
                 });
               },
-              child: Icon(
-                isSecure ? Icons.remove_red_eye : Icons.remove_red_eye_outlined,
-              ).onlyPadding(right: 16.w),
+              child:
+                  (widget.suffixIcon ??
+                          Icon(
+                            isSecure
+                                ? Icons.remove_red_eye
+                                : Icons.remove_red_eye_outlined,
+                          ))
+                      .onlyPadding(right: 16.w),
             ),
             suffixIconConstraints: BoxConstraints(maxWidth: 32.w),
           ),
