@@ -11,6 +11,7 @@ class AppColors{
   static final primary = Color(0xff007AA2);
   static final hiddenSapphire = Color(0xff00394C);
   static final greyDark = Color(0xff787878);
+  static final gray400 = Color(0xff98A2B3);
 
   static final Map<String, Color> stateColor = {
     "on review": mainColor,

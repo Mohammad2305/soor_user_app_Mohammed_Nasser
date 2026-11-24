@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:soor_user_app/features/details/presentation/ui/details_screen.dart';
+import 'package:soor_user_app/features/details_revision/presentation/ui/details_revision_screen.dart';
 import 'package:soor_user_app/features/layout/presentation/manager/layout_cubit.dart';
+import 'package:soor_user_app/features/location_confirm/presentation/ui/location_confirm_screen.dart';
 import 'package:soor_user_app/features/location_determinator/presentation/ui/location_determinator_screen.dart';
 import 'package:soor_user_app/features/profile/presentation/ui/profile_screen.dart';
 import 'package:soor_user_app/features/terms/presentation/ui/terms_screen.dart';
@@ -11,6 +14,7 @@ import '../../features/auth/presentation/ui/pages/register_screen/register_scree
 import '../../features/auth/presentation/ui/pages/sign_in-screen/sign_in.dart';
 import '../../features/auth/presentation/ui/pages/successful_screen/success.dart';
 import '../../features/conversation/presentation/ui/conversation_screen.dart';
+import '../../features/details/presentation/manager/order_details_cubit.dart';
 import '../../features/layout/presentation/ui/pages/layout.dart';
 import '../../features/splash/presentation/screens/splash_screen.dart';
 import 'routes.dart';
@@ -53,7 +57,20 @@ class RouteNavigator {
       case AppRoutes.profile:
         return MaterialPageRoute(builder: (context) => ProfileScreen());
       case AppRoutes.locationDeterminator:
-        return MaterialPageRoute(builder: (context) => LocationDeterminatorScreen());
+        return MaterialPageRoute(
+          builder: (context) => LocationDeterminatorScreen(),
+        );
+      case AppRoutes.locationConfirm:
+        return MaterialPageRoute(builder: (context) => LocationConfirmScreen());
+      case AppRoutes.details:
+        return MaterialPageRoute(
+          builder: (context) => BlocProvider(
+            create: (context) => OrderDetailsCubit(),
+            child: DetailsScreen(),
+          ),
+        );
+      case AppRoutes.detailsRevision:
+        return MaterialPageRoute(builder: (context) => DetailsRevisionScreen());
       default:
         return MaterialPageRoute(
           builder: (context) => Scaffold(

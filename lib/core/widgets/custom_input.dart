@@ -10,6 +10,8 @@ class CustomInput extends StatelessWidget {
   final Widget? suffixIcon;
   final TextInputType? keyboardType;
   final bool? readOnly;
+  final int? maxLines;
+  final int? minLines;
   final String? Function(String?)? validator;
 
   const CustomInput({
@@ -20,7 +22,7 @@ class CustomInput extends StatelessWidget {
     this.suffixIcon,
     this.keyboardType,
     this.readOnly,
-    this.validator,
+    this.validator, this.maxLines, this.minLines,
   });
 
   @override
@@ -44,6 +46,8 @@ class CustomInput extends StatelessWidget {
             hintText: hintText,
             suffixIcon: suffixIcon,
           ),
+          minLines: minLines,
+          maxLines: maxLines,
           keyboardType: keyboardType,
           readOnly: readOnly ?? false,
         ),
