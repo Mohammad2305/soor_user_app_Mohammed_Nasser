@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:soor_user_app/core/extensions/strings.dart';
 
 import '../themes/app_text_styles.dart';
 
@@ -41,7 +42,7 @@ class CustomButton extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text(
-              label,
+              label.firstCharacterUpper,
               style: textStyle?.copyWith(color: textColor) ?? AppTextStyles.textFtS14FW500.copyWith(color: textColor),
             ),
             icon ?? SizedBox.shrink(),

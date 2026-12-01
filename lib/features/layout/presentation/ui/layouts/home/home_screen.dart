@@ -11,16 +11,18 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      spacing: 16.h,
-      children: [
-        LayoutAppbar(),
-        OfferSection(),
-        ServicesSection(),
-        CurrentBookingSection(),
-        FeedbacksSection(),
-      ],
+    return SafeArea(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        spacing: 16.h,
+        children: [
+          LayoutAppbar(),
+          OfferSection(),
+          ServicesSection(),
+          CurrentBookingSection(),
+          FeedbacksSection(),
+        ],
+      ),
     );
   }
 }

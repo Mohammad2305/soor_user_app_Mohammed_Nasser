@@ -23,7 +23,7 @@ class OfferSection extends StatelessWidget {
           width: 120.w,
           label: "book now",
           textStyle: AppTextStyles.textFtS14FW500,
-          icon: Icon(Icons.arrow_forward),
+          icon: Icon(Icons.arrow_forward, size: 20.sp,),
         ).onlyPadding(top: 14.h),
       ],
     ).symmetricPadding(horizontal: 15);

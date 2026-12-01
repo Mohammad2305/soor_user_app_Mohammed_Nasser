@@ -22,7 +22,7 @@ class $AssetsImagesGen {
   final SvgGenImage logoIcon = const SvgGenImage('assets/images/logo_icon.svg');
   final SvgGenImage single = const SvgGenImage('assets/images/single.svg');
   final SvgGenImage successedOrder = const SvgGenImage(
-    'assets/images/successed_order.svg',
+    'assets/images/success_order.svg',
   );
   final SvgGenImage successful = const SvgGenImage(
     'assets/images/successful.svg',

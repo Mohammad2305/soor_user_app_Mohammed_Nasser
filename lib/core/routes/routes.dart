@@ -1,3 +1,5 @@
+import 'package:soor_user_app/features/order_setup/presentation/ui/pages/order_success/order_success.dart';
+
 class AppRoutes{
   // splash feature
   static const String splash = "Splash" ;
@@ -13,8 +15,13 @@ class AppRoutes{
   static const String layout = "Layout";
   static const String conversation = "Conversation" ;
   static const String terms = "Terms" ;
+
+  // order setup feature
   static const String locationDeterminator = "Location Determinator";
   static const String locationConfirm = "Location Confirm";
   static const String details = "Details";
   static const String detailsRevision = "Details Revision";
+  static const String orderSuccess = "Order Success";
+
+  static const String orderTracking = "Order Tracking" ;
 }

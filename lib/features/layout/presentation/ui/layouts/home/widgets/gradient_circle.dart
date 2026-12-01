@@ -26,7 +26,7 @@ class GradientCircle extends StatelessWidget {
           ),
         ),
         width: diameter.w,
-        height: diameter.h,
+        height: diameter.w,
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
