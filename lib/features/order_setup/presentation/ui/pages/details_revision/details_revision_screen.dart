@@ -7,7 +7,7 @@ import '../../widgets/location.dart';
 import '../../widgets/booking_details_container.dart';
 import 'widgets/custom_bottom_sheet.dart';
 import 'widgets/payment_methods/payment_methods.dart';
-import 'widgets/payments_summarize/payments_summarize_container.dart';
+import '../../widgets/payments_summarize_container.dart';
 
 class DetailsRevisionScreen extends StatelessWidget {
   const DetailsRevisionScreen({super.key});

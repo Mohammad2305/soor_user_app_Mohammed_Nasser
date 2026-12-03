@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import '../../../../../../../../core/themes/app_boxes_decoration.dart';
-import '../../../../../../../../core/const/colors.dart';
-import '../../../../../../../../core/extensions/strings.dart';
-import '../../../../../../../../core/themes/app_text_styles.dart';
-import 'payments_summarize_formula.dart';
+import '../../../../../core/themes/app_boxes_decoration.dart';
+import '../../../../../core/const/colors.dart';
+import '../../../../../core/extensions/strings.dart';
+import '../../../../../core/themes/app_text_styles.dart';
+import '../pages/details_revision/widgets/payments_summarize/payments_summarize_formula.dart';
 
 class PaymentsSummarizeContainer extends StatelessWidget {
   const PaymentsSummarizeContainer({super.key});
