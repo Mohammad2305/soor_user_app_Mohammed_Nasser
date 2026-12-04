@@ -4,6 +4,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:soor_user_app/core/const/assets.dart';
 import 'package:soor_user_app/core/const/colors.dart';
 import 'package:soor_user_app/core/extensions/paddings.dart';
+import 'package:soor_user_app/core/routes/routes.dart';
 
 class LayoutAppbar extends StatelessWidget {
   const LayoutAppbar({super.key});
@@ -19,7 +20,9 @@ class LayoutAppbar extends StatelessWidget {
         children: [
           SvgPicture.asset(AppAssets.logo).symmetricPadding(horizontal: 10.w),
           InkWell(
-            onTap: () {},
+            onTap: () {
+              Navigator.pushNamed(context, AppRoutes.notifications);
+            },
             child: CircleAvatar(
               backgroundColor: Theme.of(context).colorScheme.surface,
               child: Icon(

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:soor_user_app/core/extensions/main_app.dart';
 import 'package:soor_user_app/core/extensions/paddings.dart';
+import 'package:soor_user_app/core/routes/routes.dart';
 import 'package:soor_user_app/features/layout/presentation/ui/layouts/home/widgets/extra_duration.dart';
 import 'package:soor_user_app/features/order_setup/presentation/ui/pages/order_tracking/widgets/order_state_progress_container.dart';
 import 'package:soor_user_app/features/order_setup/presentation/ui/pages/order_tracking/widgets/selected_payment_method.dart';
@@ -20,7 +21,9 @@ class OrderTrackingScreen extends StatelessWidget {
     return Scaffold(
       appBar: OrderTrackingAppBar(
         leading: Icon(Icons.textsms_rounded),
-        onLeadingTap: () {},
+        onLeadingTap: () {
+          Navigator.pushNamed(context, AppRoutes.chatting);
+        },
         title: Text(
           ("#12336455").firstCharacterUpper,
           style: AppTextStyles.textFtS16FW400,

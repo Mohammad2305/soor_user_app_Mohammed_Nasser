@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:soor_user_app/features/order_setup/presentation/ui/pages/order_tracking/widgets/rating_doing.dart';
 import '../../../../../../../core/const/colors.dart';
 import '../../../../../../../core/extensions/strings.dart';
 import '../../../../../../../core/themes/app_boxes_decoration.dart';
@@ -64,7 +65,11 @@ class Order extends StatelessWidget {
           ),
           orderState == "finish"
               ? CustomButton(
-                  onTap: () {},
+                  onTap: () {
+                    showBottomSheet(context: context, builder: (context){
+                      return RatingDoing();
+                    });
+                  },
                   decoration: AppBoxDecoration.filledContainer(
                     Colors.transparent,
                     12.r,

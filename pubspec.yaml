@@ -54,6 +54,7 @@ dependencies:
   flutter_verification_code_field: ^1.2.2
   bloc: ^9.2.1
   easy_stars: ^1.1.0
+  chatview: ^3.0.0
 
 dev_dependencies:
   flutter_test:

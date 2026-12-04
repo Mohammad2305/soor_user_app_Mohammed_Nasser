@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:soor_user_app/features/connections_methods/presentation/ui/pages/calling/calling_screen.dart';
+import 'package:soor_user_app/features/connections_methods/presentation/ui/pages/chatting/chatting_screen.dart';
+import 'package:soor_user_app/features/connections_methods/presentation/ui/pages/notifications/notifications_screen.dart';
 import 'package:soor_user_app/features/layout/presentation/manager/layout_cubit.dart';
 import 'package:soor_user_app/features/order_setup/presentation/ui/pages/order_success/order_success.dart';
 import 'package:soor_user_app/features/order_setup/presentation/ui/pages/order_tracking/order_tracking_screen.dart';
@@ -33,10 +36,11 @@ class RouteNavigator {
       case AppRoutes.phoneCheck:
         final direction = settings.arguments as Map;
         return MaterialPageRoute(
-          builder: (context) => PhoneVerification(
-            phoneNumber: direction["mobile"],
-            screenName: direction["screenName"],
-          ),
+          builder: (context) =>
+              PhoneVerification(
+                phoneNumber: direction["mobile"],
+                screenName: direction["screenName"],
+              ),
         );
       case AppRoutes.success:
         final successText = settings.arguments as String;
@@ -50,7 +54,15 @@ class RouteNavigator {
       case AppRoutes.layout:
         return MaterialPageRoute(
           builder: (context) =>
-              BlocProvider(create: (context) => LayoutCubit(), child: Layout()),
+              MultiBlocProvider(
+                providers: [
+                  BlocProvider(create: (context) => LayoutCubit(),),
+                  BlocProvider(
+                    create: (context) => OrderDetailsCubit(),
+                  ),
+                ],
+                child: Layout(),
+              ),
         );
       case AppRoutes.conversation:
         return MaterialPageRoute(builder: (context) => ConversationScreen());
@@ -66,10 +78,11 @@ class RouteNavigator {
         return MaterialPageRoute(builder: (context) => LocationConfirmScreen());
       case AppRoutes.details:
         return MaterialPageRoute(
-          builder: (context) => BlocProvider(
-            create: (context) => OrderDetailsCubit(),
-            child: DetailsScreen(),
-          ),
+          builder: (context) =>
+              BlocProvider(
+                create: (context) => OrderDetailsCubit(),
+                child: DetailsScreen(),
+              ),
         );
       case AppRoutes.detailsRevision:
         return MaterialPageRoute(builder: (context) => DetailsRevisionScreen());
@@ -77,16 +90,25 @@ class RouteNavigator {
         return MaterialPageRoute(builder: (context) => OrderSuccess());
       case AppRoutes.orderTracking:
         return MaterialPageRoute(
-          builder: (context) => BlocProvider(
-            create: (context) => OrderDetailsCubit(),
-            child: OrderTrackingScreen(),
-          ),
+          builder: (context) =>
+              BlocProvider(
+                create: (context) => OrderDetailsCubit(),
+                child: OrderTrackingScreen(),
+              ),
         );
+      case AppRoutes.notifications:
+        return MaterialPageRoute(builder: (context) => NotificationsScreen());
+      case AppRoutes.chatting:
+        return MaterialPageRoute(builder: (context) => ChattingScreen());
+      case AppRoutes.calling:
+        return MaterialPageRoute(builder: (context) => CallingScreen());
       default:
         return MaterialPageRoute(
-          builder: (context) => Scaffold(
-            body: Center(child: Text('No route defined for ${settings.name}')),
-          ),
+          builder: (context) =>
+              Scaffold(
+                body: Center(
+                    child: Text('No route defined for ${settings.name}')),
+              ),
         );
     }
   }

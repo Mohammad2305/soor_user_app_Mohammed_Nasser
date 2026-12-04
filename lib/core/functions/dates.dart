@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:soor_user_app/core/extensions/strings.dart';
 import '../enums/week_days.dart';
 import '../enums/year_months.dart';
 import 'number_form.dart';
 
-class AppDates{
+class AppDates {
   static String monthDayYear(DateTime dateTime) {
     return "${Months.values[dateTime.month - 1].name} ${dateTime.day}, ${dateTime.year}";
   }
@@ -19,7 +20,7 @@ class AppDates{
 
   static String foodCourtDateForm(DateTime dateTime) {
     return "${NumberForm.twoCells(dateTime.day)} "
-        "${Months.values[dateTime.month-1].name.substring(0,3).toUpperCase()}, "
+        "${Months.values[dateTime.month - 1].name.substring(0, 3).toUpperCase()}, "
         "${NumberForm.twoCells(dateTime.hour)}:"
         "${NumberForm.twoCells(dateTime.minute)}";
   }
@@ -36,8 +37,8 @@ class AppDates{
     String formattedTime = formatter.format(dateTime);
     return formattedTime;
   }
-  
-  static String timeDateText(DateTime date){
+
+  static String timeDateText(DateTime date) {
     return "${customDateForm(date)} ${customTimeForm(date)}";
   }
 
@@ -87,7 +88,7 @@ class AppDates{
     } else if (isYesterday(dayDate)) {
       return "yesterday";
     } else {
-      return customDateForm(dayDate);
+      return "${dayDate.day} ${Months.values[dayDate.month].name.substring(0, 3).firstCharacterUpper} ${dayDate.year}";
     }
   }
 

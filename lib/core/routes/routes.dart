@@ -24,4 +24,8 @@ class AppRoutes{
   static const String orderSuccess = "Order Success";
 
   static const String orderTracking = "Order Tracking" ;
+
+  static const String notifications = "Notifications" ;
+  static const String calling = "Calling" ;
+  static const String chatting = "Chatting" ;
 }
