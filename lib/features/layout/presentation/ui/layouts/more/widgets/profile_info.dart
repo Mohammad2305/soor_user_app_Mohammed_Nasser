@@ -15,7 +15,7 @@ class ProfileInfo extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      decoration: AppBoxDecoration.general(AppColors.hiddenSapphire, 12.r),
+      decoration: AppBoxDecoration.filledContainer(AppColors.hiddenSapphire, 12.r),
       padding: EdgeInsets.symmetric(vertical: 16.h, horizontal: 18.w),
       child: Row(
         spacing: 8.w,

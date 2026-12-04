@@ -27,7 +27,7 @@ class ServicesSection extends StatelessWidget {
               onTap: () {
                 context.read<LayoutCubit>().changeIndex(1);
               },
-              decoration: AppBoxDecoration.general(Colors.transparent, 8.r),
+              decoration: AppBoxDecoration.filledContainer(Colors.transparent, 8.r),
               label: "more",
               textStyle: AppTextStyles.textFtS14FW500.copyWith(
                 color: AppColors.mainColor,

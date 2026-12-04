@@ -49,7 +49,7 @@ class DetailsScreen extends StatelessWidget {
                     }
                   },
                   padding: EdgeInsets.symmetric(vertical: 10.h),
-                  decoration: AppBoxDecoration.general(
+                  decoration: AppBoxDecoration.filledContainer(
                     AppColors.mainColor,
                     8.r,
                   ),

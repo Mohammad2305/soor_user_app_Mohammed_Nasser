@@ -14,6 +14,7 @@ class OrderDetailsCubit extends Cubit<OrderDetailsState> {
   int guardNumbers = 1;
 
   int durationHours = 1;
+  int extraDuration = 0;
   int selectedClothesIndex = 0;
   int selectedLanguage = 0;
   int isThereCoordinator = 0;
@@ -47,6 +48,11 @@ class OrderDetailsCubit extends Cubit<OrderDetailsState> {
     emit(AddHours());
   }
 
+  void addExtraHours() {
+    extraDuration++;
+    emit(AddExtraHours());
+  }
+
   void minusGuards() {
     if (guardNumbers == 1) {
       return;
@@ -61,6 +67,14 @@ class OrderDetailsCubit extends Cubit<OrderDetailsState> {
     }
     durationHours--;
     emit(MinusHours());
+  }
+
+  void minusExtraHours() {
+    if (extraDuration == 1) {
+      return;
+    }
+    durationHours--;
+    emit(MinusExtraHours());
   }
 
   void changeSelectedIndex({required int index, required String choiceLabel}) {

@@ -43,7 +43,7 @@ class ForgetPasswordForm extends StatelessWidget {
             },
             textColor: Colors.white,
             padding: EdgeInsets.symmetric(vertical: 8.h),
-            decoration: AppBoxDecoration.general(
+            decoration: AppBoxDecoration.filledContainer(
               AppColors.mainColor,
               8.r,
             ),

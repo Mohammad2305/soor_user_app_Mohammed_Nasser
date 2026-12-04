@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import '../../../../../../../../../core/const/colors.dart';
-import '../../../../../../../../../core/extensions/strings.dart';
-import '../../../../../../../../../core/themes/app_text_styles.dart';
+import '../../../../../../../core/const/colors.dart';
+import '../../../../../../../core/extensions/strings.dart';
+import '../../../../../../../core/themes/app_text_styles.dart';
 
 class CountDetermination extends StatelessWidget {
   final int count;

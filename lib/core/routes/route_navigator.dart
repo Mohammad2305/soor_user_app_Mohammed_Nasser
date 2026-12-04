@@ -76,7 +76,12 @@ class RouteNavigator {
       case AppRoutes.orderSuccess:
         return MaterialPageRoute(builder: (context) => OrderSuccess());
       case AppRoutes.orderTracking:
-        return MaterialPageRoute(builder: (context) => OrderTrackingScreen());
+        return MaterialPageRoute(
+          builder: (context) => BlocProvider(
+            create: (context) => OrderDetailsCubit(),
+            child: OrderTrackingScreen(),
+          ),
+        );
       default:
         return MaterialPageRoute(
           builder: (context) => Scaffold(

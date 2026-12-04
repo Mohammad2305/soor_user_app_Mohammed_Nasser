@@ -34,7 +34,7 @@ class _PaymentMethodsRadiosState extends State<PaymentMethodsRadios> {
           return Container(
             padding: EdgeInsets.symmetric(vertical: 8.h, horizontal: 8.w),
             decoration:
-                AppBoxDecoration.general(
+                AppBoxDecoration.filledContainer(
                   paymentMethods[index] == selectedPaymentMethod
                       ? AppColors.mainColor.withAlpha(100)
                       : AppColors.greyDark100,
@@ -51,12 +51,9 @@ class _PaymentMethodsRadiosState extends State<PaymentMethodsRadios> {
               borderRadius: BorderRadius.circular(6.9),
               clipBehavior: Clip.antiAlias,
               child: RadioListTile(
-                minTileHeight: 0.h,
                 value: paymentMethods[index],
-                minVerticalPadding: 0,
                 activeColor: AppColors.mainColor,
                 contentPadding: EdgeInsets.zero,
-                horizontalTitleGap: 0,
                 secondary: SvgPicture.asset(paymentMethods[index].icon),
                 title: Text(
                   paymentMethods[index].label.firstCharacterUpper,

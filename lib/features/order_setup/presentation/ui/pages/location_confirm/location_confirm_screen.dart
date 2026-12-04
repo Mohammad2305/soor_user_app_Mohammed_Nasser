@@ -25,7 +25,7 @@ class LocationConfirmScreen extends StatelessWidget {
         spacing: 24.h,
         children: [
           Container(
-            decoration: AppBoxDecoration.general(AppColors.appBarColor, 14.r),
+            decoration: AppBoxDecoration.filledContainer(AppColors.appBarColor, 14.r),
             padding: EdgeInsets.symmetric(vertical: 8.h, horizontal: 8.w),
             child: Location(),
           ),
@@ -67,7 +67,7 @@ class LocationConfirmScreen extends StatelessWidget {
                     Navigator.pushNamed(context, AppRoutes.details);
                   },
                   padding: EdgeInsets.symmetric(vertical: 10.h),
-                  decoration: AppBoxDecoration.general(
+                  decoration: AppBoxDecoration.filledContainer(
                     AppColors.mainColor,
                     8.r,
                   ),

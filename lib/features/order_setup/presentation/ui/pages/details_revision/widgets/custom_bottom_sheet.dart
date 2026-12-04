@@ -16,7 +16,7 @@ class CustomBottomSheet extends StatelessWidget {
       children: [
         Spacer(),
         Container(
-          decoration: AppBoxDecoration.general(
+          decoration: AppBoxDecoration.filledContainer(
             AppColors.greyDark,
             8.r,
           ).copyWith(gradient: AppColors.greyGradientColor),
@@ -30,7 +30,7 @@ class CustomBottomSheet extends StatelessWidget {
                 onTap: () {
                   Navigator.pushNamed(context, AppRoutes.orderSuccess,);
                 },
-                decoration: AppBoxDecoration.general(AppColors.mainColor, 12.r),
+                decoration: AppBoxDecoration.filledContainer(AppColors.mainColor, 12.r),
                 label: "payment",
                 padding: EdgeInsets.symmetric(vertical: 10.h),
               ),

@@ -12,7 +12,7 @@ class PaymentsSummarizeContainer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      decoration: AppBoxDecoration.general(
+      decoration: AppBoxDecoration.filledContainer(
         AppColors.greyDark,
         8.r,
       ).copyWith(gradient: AppColors.greyGradientColor),

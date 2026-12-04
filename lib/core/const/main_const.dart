@@ -21,4 +21,10 @@ class MainAppConst {
   static final String isDark = "is_dark";
 
   static final String orderList = "order_list";
+
+  static final String not = "not";
+
+  static final String processing = "processing";
+
+  static final String finished = "finished";
 }

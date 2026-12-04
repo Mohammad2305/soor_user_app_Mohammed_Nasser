@@ -25,7 +25,7 @@ class _BookingDetailsContainerState extends State<BookingDetailsContainer> {
   @override
   Widget build(BuildContext context) {
     return Container(
-      decoration: AppBoxDecoration.general(
+      decoration: AppBoxDecoration.filledContainer(
         AppColors.greyDark,
         8.r,
       ).copyWith(gradient: AppColors.greyGradientColor),
@@ -41,7 +41,7 @@ class _BookingDetailsContainerState extends State<BookingDetailsContainer> {
             children: [
               CustomButton(
                 width: 86.w,
-                decoration: AppBoxDecoration.general(Colors.transparent, 0),
+                decoration: AppBoxDecoration.filledContainer(Colors.transparent, 0),
                 label: "more".firstCharacterUpper,
                 icon: Icon(
                   !isShowed
@@ -56,7 +56,7 @@ class _BookingDetailsContainerState extends State<BookingDetailsContainer> {
               ),
               widget.isBooked
                   ? Container(
-                      decoration: AppBoxDecoration.general(
+                      decoration: AppBoxDecoration.filledContainer(
                         orders[2].color!,
                         12.r,
                       ),

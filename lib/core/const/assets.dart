@@ -12,4 +12,6 @@ class AppAssets {
   static final String logout = "$images/logout.svg";
   static final String iconLogo = "$images/icon_logo.svg";
   static final String doubleCheck = "$images/double_check.svg";
+  static final String emoji = "$images/emoji.svg";
+  static final String sparkles = "$images/sparkles.svg";
 }

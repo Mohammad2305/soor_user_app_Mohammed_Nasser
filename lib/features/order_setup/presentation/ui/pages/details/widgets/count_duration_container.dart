@@ -5,7 +5,7 @@ import '../../../../../../../../../core/const/colors.dart';
 import '../../../../../../../../../core/extensions/strings.dart';
 import '../../../../../../../../../core/themes/app_text_styles.dart';
 import '../../../../manager/order_details_cubit.dart';
-import 'count_determination.dart';
+import '../../../widgets/count_determination.dart';
 
 class CountDurationContainer extends StatelessWidget {
   const CountDurationContainer({super.key});

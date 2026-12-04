@@ -23,7 +23,7 @@ class Order extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      decoration: AppBoxDecoration.general(AppColors.appBarColor, 12.r),
+      decoration: AppBoxDecoration.filledContainer(AppColors.appBarColor, 12.r),
       padding: EdgeInsets.symmetric(vertical: 16.h, horizontal: 18.w),
       child: Column(
         spacing: 8.h,
@@ -34,7 +34,7 @@ class Order extends StatelessWidget {
             children: [
               Text("#12336455", style: AppTextStyles.textFtS14FW500),
               Container(
-                decoration: AppBoxDecoration.general(AppColors.stateColor[orderState]!, 12.r),
+                decoration: AppBoxDecoration.filledContainer(AppColors.stateColor[orderState]!, 12.r),
                 padding: EdgeInsets.symmetric(horizontal: 10.w, vertical: 2.h),
                 width: 85.w,
                 alignment: Alignment.center,
@@ -65,7 +65,7 @@ class Order extends StatelessWidget {
           orderState == "finish"
               ? CustomButton(
                   onTap: () {},
-                  decoration: AppBoxDecoration.general(
+                  decoration: AppBoxDecoration.filledContainer(
                     Colors.transparent,
                     12.r,
                   ),

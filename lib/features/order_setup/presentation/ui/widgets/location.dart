@@ -15,7 +15,7 @@ class Location extends StatelessWidget {
     return Column(
       children: [
         Container(
-          decoration: AppBoxDecoration.general(AppColors.appBarColor, 22.r),
+          decoration: AppBoxDecoration.filledContainer(AppColors.appBarColor, 22.r),
           height: 150.h,
           width: double.infinity,
           padding: EdgeInsets.symmetric(vertical: 8.h, horizontal: 8.w),

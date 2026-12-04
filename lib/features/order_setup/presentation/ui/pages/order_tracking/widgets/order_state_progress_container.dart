@@ -1,11 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:soor_user_app/core/const/main_const.dart';
+import 'package:soor_user_app/core/extensions/main_app.dart';
 import 'package:soor_user_app/core/extensions/strings.dart';
 import 'package:soor_user_app/core/themes/app_text_styles.dart';
 import 'package:soor_user_app/features/order_setup/presentation/ui/pages/order_tracking/widgets/state_circle.dart';
 
 import '../../../../../../../core/const/colors.dart';
 import '../../../../../../../core/themes/app_boxes_decoration.dart';
+import '../../../../../data/models/progress_step_model.dart';
 
 class OrderStateProgressContainer extends StatefulWidget {
   const OrderStateProgressContainer({super.key});
@@ -18,12 +21,11 @@ class OrderStateProgressContainer extends StatefulWidget {
 class _OrderStateProgressContainerState
     extends State<OrderStateProgressContainer> {
   int selectedIndex = 0;
-  List<String> items = ["guards accept", "guards arrived", "guards finish",];
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      decoration: AppBoxDecoration.general(
+      decoration: AppBoxDecoration.filledContainer(
         AppColors.greyDark,
         8.r,
       ).copyWith(gradient: AppColors.greyGradientColor),
@@ -35,24 +37,35 @@ class _OrderStateProgressContainerState
           return Row(
             spacing: 10.w,
             children: [
-              StateCircle(
-                lowerCircleColor: AppColors.hiddenSapphire,
-                middleCircleColor: AppColors.primary,
-                upperCircleColor: Colors.white,
-                child: Icon(Icons.check, size: 10.sp,),
-              ),
+              StateCircle(state: items[index].state, child: Icon(Icons.check)),
               Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(items[index].firstCharacterUpper, style: AppTextStyles.textFtS14FW600.copyWith(color: AppColors.primary)),
-                  Text("here the description is writing".firstCharacterUpper, style: AppTextStyles.textFtS14FW500),
+                  Text(
+                    items[index].title.firstCharacterUpper,
+                    style: AppTextStyles.textFtS14FW600.copyWith(
+                      color: AppColors.primary,
+                    ),
+                  ),
+                  Text(
+                    "here the description is writing".firstCharacterUpper,
+                    style: AppTextStyles.textFtS14FW500,
+                  ),
                 ],
               ),
             ],
           );
         },
         separatorBuilder: (context, index) {
-          return SizedBox(height: 10.h);
+          return Container(
+            margin: EdgeInsets.only(left: 12.w),
+            decoration: BoxDecoration(
+              border: Border(
+                left: BorderSide(color: AppColors.primary, width: 5.w),
+              ),
+            ),
+            height: 30.h,
+          );
         },
         itemCount: items.length,
       ),

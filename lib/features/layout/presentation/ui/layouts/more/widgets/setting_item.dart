@@ -19,7 +19,7 @@ class SettingItem extends StatelessWidget {
     return InkWell(
       onTap: onTap,
       child: Container(
-        decoration: AppBoxDecoration.general(AppColors.appBarColor, 12.r),
+        decoration: AppBoxDecoration.filledContainer(AppColors.appBarColor, 12.r),
         height: 56.h,
         padding: EdgeInsets.symmetric(vertical: 16.h, horizontal: 18.w),
         child: Row(

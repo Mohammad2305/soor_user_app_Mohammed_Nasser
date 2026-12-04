@@ -20,7 +20,7 @@ class OrderNavigateActions extends StatelessWidget {
               Navigator.pushNamed(context, AppRoutes.orderTracking);
             },
             padding: EdgeInsets.symmetric(vertical: 8.h),
-            decoration: AppBoxDecoration.general(AppColors.mainColor, 8.r),
+            decoration: AppBoxDecoration.filledContainer(AppColors.mainColor, 8.r),
             textColor: Colors.white,
             label: "order tracking".firstCharacterUpper,
           ),
@@ -31,7 +31,7 @@ class OrderNavigateActions extends StatelessWidget {
               Navigator.pushNamed(context, AppRoutes.layout);
             },
             padding: EdgeInsets.symmetric(vertical: 8.h),
-            decoration: AppBoxDecoration.general(
+            decoration: AppBoxDecoration.filledContainer(
               Colors.transparent,
               8.r,
             ).copyWith(border: Border.all(color: AppColors.mainColor)),

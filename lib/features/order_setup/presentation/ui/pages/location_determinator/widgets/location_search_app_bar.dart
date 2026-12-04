@@ -11,7 +11,7 @@ class LocationSearchAppBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      decoration: AppBoxDecoration.general(AppColors.appBarColor, 0),
+      decoration: AppBoxDecoration.filledContainer(AppColors.appBarColor, 0),
       padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 8.h),
       height: 56.h,
       child: Row(

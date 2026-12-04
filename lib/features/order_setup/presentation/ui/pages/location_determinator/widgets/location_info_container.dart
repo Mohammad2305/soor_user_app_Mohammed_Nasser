@@ -13,7 +13,7 @@ class LocationInfoContainer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      decoration: AppBoxDecoration.general(AppColors.appBarColor, 0),
+      decoration: AppBoxDecoration.filledContainer(AppColors.appBarColor, 0),
       padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 8.h),
       width: double.infinity,
       child: Column(
@@ -42,7 +42,7 @@ class LocationInfoContainer extends StatelessWidget {
               Navigator.pushNamed(context, AppRoutes.locationConfirm);
             },
             padding: EdgeInsets.symmetric(vertical: 10.h),
-            decoration: AppBoxDecoration.general(
+            decoration: AppBoxDecoration.filledContainer(
               AppColors.mainColor,
               8.r,
             ),

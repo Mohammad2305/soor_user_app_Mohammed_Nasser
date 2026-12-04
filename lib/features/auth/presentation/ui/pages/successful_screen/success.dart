@@ -39,7 +39,7 @@ class Success extends StatelessWidget {
                   Navigator.pushNamed(context, AppRoutes.signIn);
                 },
                 padding: EdgeInsets.symmetric(vertical: 8.h),
-                decoration: AppBoxDecoration.general(AppColors.mainColor, 8.r),
+                decoration: AppBoxDecoration.filledContainer(AppColors.mainColor, 8.r),
                 textColor: Colors.white,
                 label: "sign in".firstCharacterUpper,
               ),

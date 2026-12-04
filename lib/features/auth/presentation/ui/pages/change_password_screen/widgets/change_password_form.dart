@@ -44,7 +44,7 @@ class ChangePasswordForm extends StatelessWidget {
             },
             textColor: Colors.white,
             padding: EdgeInsets.symmetric(vertical: 8.h),
-            decoration: AppBoxDecoration.general(AppColors.mainColor, 8.r),
+            decoration: AppBoxDecoration.filledContainer(AppColors.mainColor, 8.r),
             label: "save".firstCharacterUpper,
           ).onlyPadding(bottom: 40.h),
         ],

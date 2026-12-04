@@ -18,7 +18,7 @@ class OfferSection extends StatelessWidget {
         Text("your first booking", style: AppTextStyles.textFtS24FW700),
         CustomButton(
           onTap: () {},
-          decoration: AppBoxDecoration.general(AppColors.primary, 8.r),
+          decoration: AppBoxDecoration.filledContainer(AppColors.primary, 8.r),
           padding: EdgeInsets.symmetric(vertical: 8.h, horizontal: 14.w),
           width: 120.w,
           label: "book now",

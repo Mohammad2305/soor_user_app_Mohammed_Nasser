@@ -14,6 +14,7 @@ class CustomButton extends StatelessWidget {
   final EdgeInsets? padding;
   final Color? textColor;
   final TextStyle? textStyle;
+  final bool? allowed;
 
   const CustomButton({
     super.key,
@@ -26,12 +27,13 @@ class CustomButton extends StatelessWidget {
     this.textColor,
     this.padding,
     this.textStyle,
+    this.allowed,
   });
 
   @override
   Widget build(BuildContext context) {
     return InkWell(
-      onTap: onTap,
+      onTap: (allowed??true) ? onTap : (){},
       child: Container(
         width: width,
         padding: padding,
@@ -43,7 +45,9 @@ class CustomButton extends StatelessWidget {
           children: [
             Text(
               label.firstCharacterUpper,
-              style: textStyle?.copyWith(color: textColor) ?? AppTextStyles.textFtS14FW500.copyWith(color: textColor),
+              style:
+                  textStyle?.copyWith(color: textColor) ??
+                  AppTextStyles.textFtS14FW500.copyWith(color: textColor),
             ),
             icon ?? SizedBox.shrink(),
           ],

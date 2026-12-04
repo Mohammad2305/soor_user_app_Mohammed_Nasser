@@ -18,7 +18,7 @@ class GradientCircle extends StatelessWidget {
     return InkWell(
       onTap: onTap,
       child: Container(
-        decoration: AppBoxDecoration.general(gradientColors[0], 52.r)
+        decoration: AppBoxDecoration.filledContainer(gradientColors[0], 52.r)
             .copyWith(
           gradient: LinearGradient(
             transform: GradientRotation(90),

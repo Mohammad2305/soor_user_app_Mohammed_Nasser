@@ -22,7 +22,7 @@ class OrderSuccess extends StatelessWidget {
           child: Column(
             children: [
               Container(
-                decoration: AppBoxDecoration.general(
+                decoration: AppBoxDecoration.filledContainer(
                   Colors.red,
                   200.r,
                 ).copyWith(gradient: AppColors.primaryGradientColor),

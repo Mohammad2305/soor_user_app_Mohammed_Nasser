@@ -2,10 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class AppBoxDecoration {
-  static BoxDecoration general(Color background, double? radius) =>
+  static BoxDecoration filledContainer(Color background, double? radius) =>
       BoxDecoration(
         color: background,
         borderRadius: BorderRadius.circular(radius ?? 25.r),
+      );
+
+  static BoxDecoration borderContainer(Color borderColor, double? radius) =>
+      BoxDecoration(
+        borderRadius: BorderRadius.circular(radius ?? 25.r),
+        border: BoxBorder.all(color: borderColor),
       );
 
   static BoxDecoration welcomeButton(Color background) =>

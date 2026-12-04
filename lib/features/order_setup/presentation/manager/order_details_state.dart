@@ -13,6 +13,10 @@ final class AddHours extends OrderDetailsState {}
 
 final class MinusHours extends OrderDetailsState {}
 
+final class AddExtraHours extends OrderDetailsState {}
+
+final class MinusExtraHours extends OrderDetailsState {}
+
 final class ChangeClothesIndex extends OrderDetailsState {}
 
 final class ChangeLanguageIndex extends OrderDetailsState {}
